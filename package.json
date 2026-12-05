@@ -1,0 +1,22 @@
+{
+  "name": "quickparse-cli",
+  "version": "1.0.0",
+  "description": "Fast zero‑dependency data parsing, serialization & scraping utility",
+  "type": "module",
+  "bin": {
+    "quickparse": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "developer-tools",
+    "automation",
+    "cli",
+    "nodejs",
+    "parsing",
+    "scraping"
+  ],
+  "author": "Suman Mehta",
+  "license": "MIT"
+}
